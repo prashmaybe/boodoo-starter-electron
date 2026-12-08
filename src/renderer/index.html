@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boodoo Electron Starter</title>
+</head>
+<body>
+  <div class="min-vh-100 d-flex flex-column">
+    <header class="navbar navbar-expand-lg border-bottom bg-body">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#"><span>boodoo + electron</span></a>
+        <button id="themeToggle" type="button" class="btn btn-outline-secondary btn-sm">
+          <span>Dark Mode</span>
+        </button>
+      </div>
+    </header>
+
+    <main class="container py-5 flex-grow-1">
+      <section class="text-center mb-5">
+        <span class="badge bg-primary mb-2">Electron + TypeScript + Vite</span>
+        <h1 class="display-5 fw-bold mb-3">Boodoo Electron Starter</h1>
+        <p class="lead text-muted mb-4">
+          Cross-platform desktop starter with context-isolated preload and Boodoo CSS.
+        </p>
+        <div class="d-flex justify-content-center gap-2">
+          <a href="https://boodooframework.com/" class="btn btn-primary" target="_blank" rel="noreferrer"><span>Read Docs</span></a>
+          <a href="https://github.com/prashmaybe/boodoo" class="btn btn-outline-secondary" target="_blank" rel="noreferrer"><span>GitHub</span></a>
+        </div>
+      </section>
+
+      <section class="row g-4">
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h2 class="h5 card-title">Secure Preload</h2>
+              <p class="card-text text-muted mb-0">
+                Uses <code>contextIsolation: true</code> and <code>nodeIntegration: false</code> by default.
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6">
+          <div class="card h-100">
+            <div class="card-body">
+              <h2 class="h5 card-title">Runtime Theming</h2>
+              <p class="card-text text-muted mb-0">
+                Switch light and dark modes dynamically via <code>data-boodoo-theme</code>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-top py-4">
+      <div class="container text-center">
+        <p class="text-muted mb-0">Built with Boodoo Framework</p>
+      </div>
+    </footer>
+  </div>
+  <script type="module" src="./main.ts"></script>
+</body>
+</html>

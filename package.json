@@ -1,0 +1,21 @@
+{
+  "name": "boodoo-starter-electron",
+  "version": "1.0.0",
+  "description": "Official Electron + TypeScript + Vite starter repository for Boodoo Framework",
+  "main": "dist/main/main.js",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.main.json && vite build",
+    "start": "npm run build && electron ."
+  },
+  "dependencies": {
+    "boodoo": "^1.4.0"
+  },
+  "devDependencies": {
+    "electron": "^33.2.0",
+    "typescript": "~5.7.2",
+    "vite": "^5.4.11"
+  },
+  "license": "MIT"
+}
