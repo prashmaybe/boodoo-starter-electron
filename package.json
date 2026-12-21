@@ -10,7 +10,7 @@
     "start": "npm run build && electron ."
   },
   "dependencies": {
-    "boodoo": "^1.4.2"
+    "boodoo": "^1.4.4"
   },
   "devDependencies": {
     "electron": "^33.2.0",
