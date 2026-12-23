@@ -1,6 +1,6 @@
 # Boodoo Electron Starter
 
-Official Electron + TypeScript + Vite starter repository for **Boodoo Framework** (`boodoo@^1.4.5`).
+Official Electron + TypeScript + Vite starter repository for **Boodoo Framework** (`boodoo@^1.4.6`).
 
 ## Quick Start
 
